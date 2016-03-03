@@ -2,11 +2,11 @@
 
 ##Users
 * nickname
-* avater
+* avator
 * self-introduction
 * job
 
-##Projects
+##Protospaces
 * title
 * image
 * content
