@@ -2,8 +2,8 @@
 
 ##Users
 * nickname
-* avator
-* self-introduction
+* avatar
+* self_introduction
 * job
 
 ##Protospaces
@@ -11,12 +11,15 @@
 * image
 * concept
 * title
+* user_id
 
 ##Tags
 * tag_name
 
 ##Comments
 * text
+* user_id
+* project_id
 
 ##likes
 * user_id
