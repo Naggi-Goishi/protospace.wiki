@@ -16,3 +16,7 @@
 
 ##Comments
 * text
+
+##likes
+* user_id
+* project_id
