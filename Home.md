@@ -1,26 +1,28 @@
 #Tables
 
 ##Users
-* nickname
+* name
 * avatar
 * self_introduction
 * job
 
-##Protospaces
+##Projects
 * catch_copy
-* image
 * concept
 * title
-* user_id
+
+##images
+* image
+* user
+* projects
 
 ##Tags
-* tag_name
+* name
 
 ##Comments
 * text
-* user_id
-* project_id
 
 ##likes
 * user_id
 * project_id
+
