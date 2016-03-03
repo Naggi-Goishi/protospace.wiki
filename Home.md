@@ -7,9 +7,10 @@
 * job
 
 ##Protospaces
-* title
+* catch_copy
 * image
-* content
+* concept
+* title
 
 ##Tags
 * tag_name
