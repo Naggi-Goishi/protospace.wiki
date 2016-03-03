@@ -6,7 +6,7 @@
 * self-introduction
 * job
 
-##Products
+##Projects
 * title
 * image
 * content
