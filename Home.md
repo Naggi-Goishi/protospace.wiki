@@ -37,29 +37,29 @@
 
 
 ##Relation
-###user and projects **one vs. many**
+###user and projects one vs. many
 * user has_many projects
 * project belongs_to user
 
-###user and likes **one vs. many**
+###user and likes one vs. many
 * no description
 
-###projecrt and likes **one vs. many **
+###projecrt and likes one vs. many 
 * project has_many likes
 * like belongs_to project
 
-###projects and tags **many vs. many**
+###projects and tags many vs. many
 * projects has_many tags through projects_tags
 * tags has_mant tags through projects_tags
 
-###user and comments **one vs. many**
+###user and comments one vs. many
 * user has_many comments
 * comment belong_to user
 
-###project and comments **one vs. many**
+###project and comments one vs. many
 * project has_many comments
 * comment belongs_to project
 
-###project has_many project_images **one vs. many**
+###project has_many project_images one vs. many
 * project has_many project_images
 * project_image belongs_to project
