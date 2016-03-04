@@ -5,6 +5,7 @@
 * avatar
 * profile
 * job
+* member
 
 ##Projects
 * catch_copy
