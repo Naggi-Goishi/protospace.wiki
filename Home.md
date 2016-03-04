@@ -3,7 +3,7 @@
 ##Users
 * name
 * avatar
-* self_introduction
+* profile
 * job
 
 ##Projects
